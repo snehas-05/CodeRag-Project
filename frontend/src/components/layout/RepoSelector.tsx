@@ -17,7 +17,7 @@ const RepoSelector: React.FC = () => {
     );
   }, [repositories, searchQuery]);
 
-  const getStatusColor = (status: string) => {
+  const getStatusColor = (status?: string) => {
     switch (status) {
       case 'Ready': return 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20';
       case 'Syncing': return 'bg-amber-500/10 text-amber-500 border-amber-500/20';
