@@ -113,7 +113,7 @@ const MessageBubble: React.FC<MessageBubbleProps> = ({ message }) => {
                     h2: ({children}) => <h2 className="text-base font-black mt-3 mb-2 text-text-primary tracking-tight">{children}</h2>,
                     h3: ({children}) => <h3 className="text-sm font-black mt-2 mb-1.5 text-text-primary tracking-tight">{children}</h3>,
                     ul: ({children}) => <ul className="list-disc pl-5 mb-2.5 space-y-0.5 text-[13px]">{children}</ul>,
-                    ol: ({children}) => <ol className="list-decimal pl-5 mb-2.5 space-y-0.5 text-[13px]">{ol}</ol>,
+                    ol: ({children}) => <ol className="list-decimal pl-5 mb-2.5 space-y-0.5 text-[13px]">{children}</ol>,
                     li: ({children}) => <li className="mb-0.5">{children}</li>,
                     blockquote: ({children}) => (
                       <blockquote className="border-l-3 border-accent/30 bg-accent/5 px-3 py-2 my-3 italic text-text-secondary rounded-r-md text-[13px]">
